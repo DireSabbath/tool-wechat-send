@@ -1,5 +1,7 @@
 # wechat-send
 
+> [English](README.en.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [日本語](README.ja.md) | [Português](README.pt.md) | [한국어](README.ko.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [Italiano](README.it.md)
+
 微信 4.x 文本发送探针。
 
 结论：本机 4.2.0.53 忽略一切合成输入（SendInput / PostMessage / 剪贴板 Ctrl+V），脚本在该版本不生效，仅保留排查过程与结论。
